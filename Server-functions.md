@@ -54,4 +54,4 @@ local particles = ImportPackage("particles")
 * id : id of the particle returned by CreateLoopParticle function
 
 ### DestroyAttachedLoopParticle(id)
-* id : id of the particle returned by CreateLoopParticle function
+* id : id of the particle returned by CreateLoopParticleAttached function
